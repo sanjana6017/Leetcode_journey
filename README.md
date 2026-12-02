@@ -36,6 +36,7 @@
 | [0012-integer-to-roman](https://github.com/sanjana6017/Leetcode_journey/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/sanjana6017/Leetcode_journey/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/sanjana6017/Leetcode_journey/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/sanjana6017/Leetcode_journey/tree/master/0020-valid-parentheses) |
 ## Trie
 |  |
 | ------- |
@@ -60,4 +61,12 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sanjana6017/Leetcode_journey/tree/master/0004-median-of-two-sorted-arrays) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sanjana6017/Leetcode_journey/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sanjana6017/Leetcode_journey/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
