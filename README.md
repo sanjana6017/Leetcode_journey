@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sanjana6017/Leetcode_journey/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/sanjana6017/Leetcode_journey/tree/master/0014-longest-common-prefix) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sanjana6017/Leetcode_journey/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Hash Table
@@ -51,4 +52,12 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sanjana6017/Leetcode_journey/tree/master/0003-longest-substring-without-repeating-characters) |
+## Binary Search
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sanjana6017/Leetcode_journey/tree/master/0004-median-of-two-sorted-arrays) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sanjana6017/Leetcode_journey/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
