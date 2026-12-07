@@ -10,7 +10,6 @@ class Solution {
 
         for (int i = 0; i < nums.length - 2; i++) {
 
-            // Skip duplicate first numbers
             if (i > 0 && nums[i] == nums[i - 1]) {
                 continue;
             }
@@ -31,7 +30,6 @@ class Solution {
                     left++;
                     right--;
 
-                    // Skip duplicate numbers
                     while (left < right &&
                            nums[left] == nums[left - 1]) {
                         left++;
