@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sanjana6017/Leetcode_journey/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/sanjana6017/Leetcode_journey/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/sanjana6017/Leetcode_journey/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/sanjana6017/Leetcode_journey/tree/master/0015-3sum) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sanjana6017/Leetcode_journey/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -81,6 +82,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sanjana6017/Leetcode_journey/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/sanjana6017/Leetcode_journey/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/sanjana6017/Leetcode_journey/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sanjana6017/Leetcode_journey/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 ## Dynamic Programming
@@ -127,4 +129,8 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/sanjana6017/Leetcode_journey/tree/master/0100-same-tree) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/sanjana6017/Leetcode_journey/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
